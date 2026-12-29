@@ -1,6 +1,6 @@
 # TOCATU Afinador
 
-Afinador online para violão, guitarra, baixo e outros instrumentos: [afinador.tocatu.com](https://afinador.tocatu.com). Este repositório tem a versão 4.4.
+Afinador online para violão, guitarra, baixo e outros instrumentos: [afinador.tocatu.com](https://afinador.tocatu.com). Este repositório tem a versão 4.6.
 
 - O som do microfone é analisado no próprio aparelho; nada é gravado nem enviado
 - Português, espanhol e inglês

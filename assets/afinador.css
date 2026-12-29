@@ -324,3 +324,19 @@ tr.atual .mini{background:var(--laranja);border-color:var(--laranja);color:#1F13
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .botao:active,.insts a:active,.corda:active .corda-bola{transform:none}
 }
+
+/* v4.6 (24/12/2026): menu igual ao do tocatu.com. O logo e o Entrar ficam na barra dos sites; aqui ficam só as páginas do afinador. */
+.topo{padding:4px max(16px,4vw,env(safe-area-inset-right)) 4px max(16px,4vw,env(safe-area-inset-left))}
+.topo .marca{text-decoration:none}
+.topo nav{flex:1 1 auto}
+.topo .idioma{margin-left:auto}
+.topo .marca img{display:none}
+.topo .marca::after{content:"AFINADOR";color:#fff;font:700 1.1rem/1 "Fredoka",sans-serif;letter-spacing:.06em}
+html[lang^="en"] .topo .marca::after{content:"TUNER"}
+@media not all and (prefers-color-scheme:dark){
+.topo{background:#fff;color:#14142B;border-bottom:1px solid rgba(20,20,43,.08)}
+.topo .marca::after{color:#14142B}
+.topo .lk{color:#4D4D66}
+.topo .idioma summary{color:#14142B;background:#F0F1F8}
+.topo .lk:hover,.topo .idioma summary:hover{color:#14142B;background:#E6E7F2}
+}

@@ -3,7 +3,7 @@
    Arquivos (CSS, JS, fontes, imagens): usa a cópia guardada; como o endereço muda com ?v=, nunca fica velho.
    O manifest e a API (/api/v1) seguem a regra das páginas: rede primeiro, cópia guardada sem conexão.
    Troque o número abaixo a cada publicação para limpar as cópias antigas. */
-var CACHE = 'afinador-v4.4';
+var CACHE = 'afinador-v4.6';
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));
