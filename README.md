@@ -26,8 +26,8 @@ php -S localhost:8000
 | `app/app.php` | manifest, API e ligação com apps |
 | `app/app-config.php` | dados públicos das lojas de apps |
 
-## Direitos
+## Licença
 
-© TOCATU, um projeto da Torremundi Digital & IA. Todos os direitos reservados.
+O código deste repositório está sob a licença MIT, ver [LICENSE](LICENSE). © TOCATU, um projeto da Torremundi Digital & IA.
 
 As fontes Fredoka e Space Grotesk seguem a SIL Open Font License 1.1.
